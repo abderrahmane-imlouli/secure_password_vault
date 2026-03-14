@@ -1,5 +1,5 @@
 
-````markdown
+
 # Mini Password Vault 
 
 A simple **Python-based password manager** that securely stores your account credentials using encryption (`cryptography` library). Designed to manage your accounts safely from the terminal.
@@ -21,7 +21,7 @@ A simple **Python-based password manager** that securely stores your account cre
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/mini-password-vault.git
+git clone https://github.com/abderrahmane-imlouli/secure_password_vault.git
 cd secure-password-vault
 ````
 
